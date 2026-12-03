@@ -1,0 +1,35 @@
+.sr-room{--paper:#e8d9bb;--ink:#211c18;--amber:#f09a55;position:absolute;inset:0;display:flex;flex-direction:column;gap:3.2%;padding:3.7% 5%;color:var(--paper);background:radial-gradient(ellipse at 30% 65%,#3d3024 0,transparent 62%),#1b1816;overflow:auto}
+.sr-mast{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #716354;padding-bottom:1.2%;font:600 clamp(12px,1.18cqw,18px)/1.2 "SimSun",serif;letter-spacing:.11em}
+.sr-mast i{font-style:normal;color:#b6794f;margin:0 .4em}
+.sr-back,.sr-volume button{color:var(--paper);background:transparent;border:1px solid #8a7762}
+.sr-back{font:500 clamp(11px,1.05cqw,16px)/1.4 "Microsoft YaHei",sans-serif;padding:.4em .9em}
+.sr-grid{display:grid;grid-template-columns:minmax(0,1.57fr) minmax(0,1fr);gap:5%;flex:1;min-height:0;align-items:center}
+.sr-player{min-width:0;background:#211e1a;border:1px solid #8f7553;box-shadow:0 .8em 2em #08050366;align-self:center}
+.sr-player figure{margin:0;background:#29221b;aspect-ratio:1.65;overflow:hidden}
+.sr-player figure img{width:100%;height:100%;object-fit:cover;object-position:center 53%;display:block}
+.sr-transport{display:grid;grid-template-columns:auto minmax(6em,1fr) 36%;align-items:center;gap:3%;padding:3% 4%;border-top:1px solid #8b7355;background:linear-gradient(110deg,#29231e,#191614)}
+.sr-transport button{width:clamp(30px,3.8cqw,62px);aspect-ratio:1;border-radius:50%;background:#d5c1a1;color:#28231e;border:2px solid #44372c;box-shadow:0 0 0 1px #b69d7d;font:700 clamp(13px,1.43cqw,21px) Georgia,serif}
+.sr-track{display:grid;gap:.25em}
+.sr-track small,.sr-record small{font:600 clamp(10px,.94cqw,15px)/1.2 "Microsoft YaHei",sans-serif;letter-spacing:.08em}
+.sr-track small{color:#c5b79f}.sr-track small[data-playing=true]{color:var(--amber)}
+.sr-track b{font:700 clamp(15px,2.02cqw,31px)/1.2 "SimSun",serif}
+.sr-timeline{display:grid;text-align:right;font:clamp(10px,.95cqw,14px)/1.5 Consolas,monospace;color:#d8c7ab;gap:.25em}
+.sr-timeline input{width:100%;margin:0;accent-color:#de9259;cursor:pointer}
+.sr-list{display:flex;flex-direction:column;align-self:center;gap:1.95cqw}
+.sr-list header{border-top:1px solid #b7a48b;padding-top:4%}
+.sr-list header p{font:italic clamp(12px,1.25cqw,20px)/1.3 Georgia,serif;color:#c7a785;letter-spacing:.03em}
+.sr-list h2{font:700 clamp(30px,4.65cqw,74px)/1.2 "STSong","SimSun",serif;color:#f2e9d5;margin:.1em 0 0;letter-spacing:.015em}
+.sr-records{display:grid;gap:.75cqw}
+.sr-record{border:1px solid #6e604f;display:grid;grid-template-columns:23% 1fr auto;align-items:center;text-align:left;background:#27231e;color:#e7dac3;padding:0 .85em 0 0;min-height:5.8cqw}
+.sr-record img{width:100%;height:100%;aspect-ratio:1.3;object-fit:cover;display:block}
+.sr-record:first-child img{object-position:75% center}
+.sr-record span{display:grid;gap:.36em;padding:.4em .8em}
+.sr-record small{color:#c2af96}.sr-record b{font:700 clamp(14px,1.76cqw,28px)/1.18 "SimSun",serif}
+.sr-record i{font:normal .9em/1 sans-serif;color:#998c76}
+.sr-record[aria-pressed=true]{background:#e5d5b9;border-color:#e5d5b9;color:#282019;box-shadow:inset 3px 0 #e2904e}
+.sr-record[aria-pressed=true] small,.sr-record[aria-pressed=true] i{color:#784727}
+.sr-volume{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #6f6252;padding-top:3.6%;color:#d4c2a7;font-size:clamp(11px,1.13cqw,17px)}
+.sr-volume span{display:flex;align-items:center;gap:.3em}
+.sr-volume output{min-width:3.8em;text-align:center;font-family:Consolas,monospace}
+.sr-volume button{min-width:2.4em;padding:.16em .4em}.sr-room button:focus-visible,.sr-room input:focus-visible{outline:2px solid #f1a264;outline-offset:3px}
+@media(max-aspect-ratio:4/5){.sr-room{padding:6%}.sr-grid{grid-template-columns:1fr;gap:4%;align-content:start;min-height:auto}.sr-list{gap:3vw}.sr-player figure{aspect-ratio:2.1}.sr-list h2{font-size:8vw}.sr-records{grid-template-columns:1fr 1fr}.sr-record{grid-template-columns:27% 1fr;min-height:12vw}.sr-record i{display:none}.sr-record span{padding:.4em}.sr-list header{padding-top:.6em}.sr-transport{padding:3%}.sr-volume{padding-top:2%}}

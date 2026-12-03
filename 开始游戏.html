@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1d1916">
+  <title>银星最后一场 · 香港旺角 1996</title>
+  <link rel="stylesheet" href="街机/game.css">
+  <link rel="stylesheet" href="试映/设计.css">
+  <link rel="stylesheet" href="试映/广播.css">
+  <link rel="stylesheet" href="试映/对阵场刊.css">
+  <link rel="stylesheet" href="试映/战斗提示.css">
+  <script defer src="街机/data.js"></script>
+  <script defer src="试映/绝招谱.js"></script>
+  <script defer src="试映/对战.js"></script>
+  <script defer src="街机/stage.js"></script>
+  <script defer src="试映/擂台.js"></script>
+  <script defer src="试映/姿势轮廓.js"></script>
+  <script defer src="试映/舞台光色.js"></script>
+  <script defer src="试映/绝招演出.js"></script>
+  <script defer src="街机/music.js"></script>
+  <script defer src="试映/存档.js"></script>
+  <script defer src="街机/tips.js"></script>
+  <script defer src="试映/战斗提示.js"></script>
+  <script defer src="试映/界面.js"></script>
+  <script defer src="试映/广播.js"></script>
+  <script defer src="试映/流程.js"></script>
+</head>
+<body>
+  <main id="cabinet" aria-label="银星最后一场">
+    <audio id="battle-bgm" preload="metadata" loop src="音乐/雨棚下开擂.ogg"></audio>
+    <audio id="lobby-bgm" preload="metadata" loop src="试映/散场前的灯.ogg"></audio>
+    <audio id="entry-chime" preload="auto" src="试映/入场铃.ogg"></audio>
+    <canvas id="arena" width="1280" height="720" hidden aria-label="茶餐厅格斗擂台"></canvas>
+    <aside id="fight-tips" hidden aria-label="当前角色的键盘操作与特色技"></aside>
+    <div id="screen"></div>
+    <button id="pause-key" type="button" hidden aria-label="暂停对战">Ⅱ <span>暂停</span></button>
+    <p id="notice" role="status" aria-live="polite"></p>
+    <input id="import-file" type="file" accept=".json,application/json" hidden>
+    <noscript>请在浏览器中启用 JavaScript。</noscript>
+  </main>
+</body>
+</html>

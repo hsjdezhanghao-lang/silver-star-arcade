@@ -1,0 +1,61 @@
+/* The compact strips reuse the cabinet bindings, held-key feedback and facing-aware move strings. */
+#cabinet #fight-tips[data-mode]{
+  inset:auto 2.05% 2.2%;max-width:none;display:flex;justify-content:space-between;align-items:end;
+  gap:0;line-height:1;font-size:clamp(9px,1.02cqw,16px)
+}
+#cabinet #fight-tips .control-ticket{
+  --seat-ink:#ffae79;flex:none;display:flex;height:2.65em;align-items:stretch;border:1px solid #a59b81;
+  background:rgba(18,32,29,.93);border-radius:2px;box-shadow:0 2px 3px #18201936
+}
+#cabinet #fight-tips .control-ticket:nth-of-type(2){--seat-ink:#99ddd8}
+#cabinet #fight-tips .ct-stub{
+  min-width:2.55em;background:var(--seat-ink);color:#15221c;border:0;padding:0 .42em;display:grid;place-items:center
+}
+#cabinet #fight-tips .ct-seat{color:inherit;font:700 1em/1 Arial,sans-serif}
+#cabinet #fight-tips .ct-name,#cabinet #fight-tips .ct-command,#cabinet #fight-tips .ct-note,
+#cabinet #fight-tips .ct-directions .ct-bind:not(:first-child){display:none}
+#cabinet #fight-tips .ct-core{display:flex;align-items:center;justify-content:center;padding:0 .65em;gap:0}
+#cabinet #fight-tips .ct-binds{display:flex;gap:.65em}
+#cabinet #fight-tips .ct-group{gap:.49em}
+#cabinet #fight-tips .ct-strikes{border-color:#b9b09765;padding-left:.6em}
+#cabinet #fight-tips .ct-bind{gap:.14em}
+#cabinet #fight-tips .ct-label{font-size:.96em}
+#cabinet #fight-tips .ct-key{
+  min-width:1.42em;height:1.44em;font:600 .98em/1 Consolas,monospace;background:#33433c;color:#fff3de;
+  border:1px solid #a1a28c;border-radius:2px;padding:0 .15em;box-shadow:none
+}
+#cabinet #fight-tips .ct-key.is-down{color:#15211d;background:#ffdc9b;border-color:#fff5cf;transform:translateY(1px)}
+#cabinet[data-view=fight] #pause-key,#cabinet #move-book-key{
+  position:absolute;z-index:3;min-width:0;height:2.65em;margin:0;padding:.3em .65em;display:inline-flex;
+  align-items:center;justify-content:center;gap:.38em;border:1px solid #a59b81;border-radius:2px;
+  font:600 clamp(9px,1.02cqw,16px)/1 "Microsoft YaHei",sans-serif;
+  color:#f5e9ce;background:#17231ff2;box-shadow:none;pointer-events:auto;white-space:nowrap
+}
+#cabinet[data-view=fight] #pause-key{bottom:2.2%;right:auto;left:calc(50% + .3cqw)}
+#cabinet[data-view=fight] #pause-key span{display:inline}
+#cabinet #move-book-key{bottom:0;right:calc(50% + .3cqw)}
+#cabinet #move-book-key kbd,#cabinet #pause-key kbd{border:1px solid #9c9e87;border-radius:2px;padding:.12em .23em;color:#fff3de;font:.91em/1 Consolas,monospace}
+#cabinet #move-book{pointer-events:auto;position:absolute;bottom:calc(100% + .7em);left:50%;transform:translateX(-50%);
+  width:max-content;max-width:98%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2.4em;
+  border:1px solid #b0a180;background:rgba(22,34,29,.97);box-shadow:0 4px 20px #10181174;padding:1em 1.3em;
+  font:500 clamp(10px,1.03cqw,16px)/1.45 "Microsoft YaHei",sans-serif;color:#f0e6cd}
+#move-book h3{grid-column:1/-1;border-bottom:1px solid #89836b;padding:0 0 .4em;margin-bottom:.4em;font:700 1.4em/1.2 "SimSun",serif}
+#cabinet #fight-tips[data-mode=cpu] #move-book{grid-template-columns:minmax(0,1fr)}
+#move-book section{grid-row:2;min-width:0}
+#move-book h4{font:700 1.25em/1.25 "SimSun",serif;color:#ffae79;margin:.22em 0 .45em}
+#move-book section:nth-of-type(2) h4{color:#99ddd8}
+#move-book p{margin:.3em 0;overflow-wrap:anywhere}
+@container(max-width:680px){
+  #cabinet #fight-tips .ct-group{gap:.28em}
+  #cabinet #fight-tips .ct-stub{min-width:2em}
+  #cabinet #fight-tips .ct-binds{gap:.32em}
+  #cabinet #fight-tips .ct-strikes{padding-left:.32em}
+  #cabinet #fight-tips .ct-core{padding:0 .4em}
+}
+@container(max-width:490px){
+  #cabinet #fight-tips[data-mode]{display:flex;flex-direction:column;gap:3px;align-items:flex-start;bottom:2.2%;font-size:11px}
+  #cabinet #fight-tips .control-ticket{height:2em}
+  #cabinet #move-book-key{right:0;bottom:0}
+  #cabinet[data-view=fight] #pause-key{right:2.05%;left:auto;bottom:calc(2.2% + 2.6em + 3px)}
+  #cabinet #move-book{width:100%;max-height:64vh;overflow:auto;column-gap:1em}
+}

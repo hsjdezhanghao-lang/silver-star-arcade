@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<base href="../"><title>银星最后一场 · 十二人绝招谱</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#181817;color:#f5e8cd;font:16px/1.55 "Microsoft YaHei",sans-serif}
+main{max-width:1450px;margin:auto;padding:clamp(16px,3vw,48px)}header,.controls,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:1px solid #5c5349;padding-bottom:12px}h1,h2{font-family:SimSun,serif;margin:0}h1{font-size:clamp(24px,3vw,42px)}
+a{color:#edbb92}nav{margin:18px 0;gap:5px}button{background:#272521;color:#f3e7d2;border:1px solid #756656;padding:7px 13px;font:inherit;cursor:pointer}
+button:hover,button:focus-visible,button[aria-pressed=true]{outline:1px solid #ffc581;background:#884831}button:disabled{opacity:.52;cursor:default}
+.spread{display:grid;grid-template-columns:minmax(0,2.25fr) minmax(250px,.88fr);gap:clamp(16px,2vw,32px)}
+canvas{width:100%;height:auto;display:block;background:#100f0d;border:1px solid #786650}.controls{margin-top:12px}
+article{border-top:3px solid var(--accent,#d98160);padding:15px 0}h2{font-size:clamp(29px,3.1vw,53px);color:var(--accent)}
+article h3{margin:1.3em 0 .22em;font-size:14px;color:#d3bba0;letter-spacing:.1em}p{margin:.3em 0}.credit,#status{font-size:13px;color:#cfbda6}
+@media(max-width:800px){.spread{grid-template-columns:1fr}article{padding-top:10px}nav button{padding:4px 9px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+<script defer src="街机/data.js"></script><script defer src="试映/绝招谱.js"></script><script defer src="试映/对战.js"></script>
+<script defer src="街机/stage.js"></script><script defer src="试映/擂台.js"></script>
+<script defer src="试映/姿势轮廓.js"></script><script defer src="试映/舞台光色.js"></script><script defer src="试映/绝招演出.js"></script>
+<script defer src="试映/试招.js"></script></head>
+<body><main><header><h1>十二人绝招谱</h1><a href="界面试映.html">回到银星戏院 ↗</a></header>
+<nav id="cast" aria-label="选择演示角色"></nav><div class="spread"><section><canvas id="preview" width="1280" height="720" aria-label="满格大招实机演示"></canvas>
+<div class="controls"><button id="replay">重放大招</button><button id="pause">暂停演示</button><button id="sound">开启声音</button><span id="status" role="status"></span></div></section>
+<article id="card"><p class="credit" id="who"></p><h2 id="move"></h2><p id="combat"></p><h3>银星旧事</h3><p id="story"></p><h3>命中演出</h3><p id="effect"></p>
+<h3>擂台操作</h3><p>每回合本人有效命中六次蓄满。P1 按空格，P2 按 Enter；放招即消耗。</p><p class="credit">图鉴在已蓄满的练习局中演示。</p></article></div></main></body></html>
